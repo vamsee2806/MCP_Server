@@ -3,6 +3,8 @@
 Name: T. Vamsi Krishna  
 Reg No: 261FB04043
 
+Ownership : [![M8ven Score](https://m8ven.ai/badge/mcp/vamsee2806-mcp-server-1oxcpr?v=ae918dd24f66087f76cab445581d591a)](https://m8ven.ai/mcp/vamsee2806-mcp-server-1oxcpr?s=readme)
+
 ## Project Overview
 This project is a simple Python-based MCP (Model Context Protocol) server that exposes multiple callable tools for basic operations. The server is defined in [server.py](server.py), and the workspace is configured to launch it through [.vscode/mcp.json](.vscode/mcp.json).
 
